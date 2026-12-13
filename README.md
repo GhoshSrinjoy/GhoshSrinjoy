@@ -38,7 +38,7 @@ I hold a **Master’s in Data Science from FAU Erlangen-Nürnberg** and have ove
 
 **MCP tools:** [LinkedIn Jobs](https://github.com/GhoshSrinjoy/linkedin-job-mcp) · [Overleaf](https://github.com/GhoshSrinjoy/Overleaf-mcp) · [Web Search](https://github.com/GhoshSrinjoy/Web_search_mcp)
 
-[Try imgedit](https://ghoshsrinjoy.github.io/Image-Editing/) · [Explore all projects](https://varshaspam02-spec.github.io/portfolio/projects/index.html)
+[Try imgedit](https://ghoshsrinjoy.github.io/Image-Editing/) · [Explore all projects](https://ghoshsrinjoy.github.io/projects/)
 
 ## Research: RICHES
 
@@ -91,7 +91,7 @@ My thesis evaluation reported a **93.7% completion rate**, with the system opera
 
 - [Clustering algorithms: mathematical foundations and practical applications](https://medium.com/@srinjoy.ghosh/a-comprehensive-guide-to-clustering-algorithms-mathematical-foundations-and-practical-applications-f3824a4ff62f)
 - [Types of quantization: an interactive guide](https://ghoshsrinjoy.github.io/Quantization-with-Playgrounds/)
-- [Machine learning playgrounds](https://varshaspam02-spec.github.io/portfolio/spaces/index.html): clustering, PCA, decision trees, neural networks, optimization, manifold learning, attention, and object detection.
+- [Machine learning playgrounds](https://ghoshsrinjoy.github.io/spaces/): clustering, PCA, decision trees, neural networks, optimization, manifold learning, attention, and object detection.
 
 <details>
 <summary><b>Earlier experience & projects</b></summary>
